@@ -1,0 +1,19 @@
+gremlin.graph=org.janusgraph.core.JanusGraphFactory
+query.batch=true
+query.fast-property=false
+storage.buffer-size=10240
+storage.cql.batch-statement-size=200
+storage.backend=cql
+storage.hostname=localhost
+storage.cql.keyspace=lemaatrjanusgraphsilver
+cache.db-cache = true
+index.janus.index-name=lemaatrjanusgraphsilver
+index.janus.backend=elasticsearch
+index.janus.hostname=11.182.230.151:9200
+query.smart-limit=false
+persistence.enabled=false
+schema.default=none
+
+index.janus.elasticsearch.create.ext.number_of_shards=1
+index.janus.elasticsearch.create.ext.number_of_replicas=1
+index.janus.elasticsearch.create.ext.shard.check_on_startup=true
